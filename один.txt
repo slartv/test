@@ -1,0 +1,7 @@
+total 36
+drwxrwxrwx 1 ehome ehome  4096 Oct  9  2025 .
+drwxrwxrwx 1 ehome ehome  4096 Oct  8 19:55 ..
+drwxrwxrwx 1 ehome ehome  4096 Oct  9 00:04 .git
+-rwxrwxrwx 1 ehome ehome 35149 Oct  8 19:55 LICENSE
+-rwxrwxrwx 1 ehome ehome    12 Oct  8 19:55 README.md
+-rwxrwxrwx 1 ehome ehome     0 Oct  9  2025 один.txt
